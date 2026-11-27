@@ -1,0 +1,16 @@
+# Welcome to Saltmarsh
+Nestled on the coast of the *Unterzee* is Saltmarsh, a sleepy fishing village that sits on the precipice of destruction. Smugglers guide their ships to hidden coves, willing to slit the throat of any who cross their path. Monsters gather beneath the waves. Drowned sailors stir to unnatural life, animated by dark magic. The cult of a forbidden god extends its reach. While Saltmarsh slumbers, the evils that seek to plunder it grow stronger. Heroes must arise to keep the waves safe!<br><br>Saltmarsh is a nondescript fishing village tucked away on the eastern shores of Kaer Darul. Fishing and trade have brought wealth to Saltmarsh’s roughly five thousand mostly Dwarven residents. Inns and taverns include the Wicker Goat, Empty Net, and Snapping Line. Other notable locations include the [Placeholder] Anvil forge, the temple of Saint Procan, Kester’s Leather Goods, the Mariner’s Guildhall, and the Weekly Market.
+
+# Brief History of Saltmarsh
+For the past few decades the Government of Kaer Darul was occupied with a brutal war against an invading horde of demons that flowed in from the nearby Abyssonian ruins. Pirates, Smugglers, and Abyssonian bands slowly began to take over the south and built a loose confederacy known as the Hold of the Sea Princes. Saltmarsh suffered as the village succumbed to piracy and slavery.<br><br>Five years ago the *Keepers of the End* delved into the ruins of Vlyn'darastyl and put an end to the demonic invasion once and for all. Now, the City of Mindan has shifted its focus homeward, and with a concentrated effort managed to shatter the Sea Princes. With the Sea Princes on the run, the City sent troops and agents to establish security and trade. A band of dwarves has arrived, carrying the King's decree, and began to mine the nearby hills.<br><br>Although the recent changes stand to bring new prosperity to the area, many locals don't want to see their home changed.
+
+# Factions of Saltmarsh
+The people of Saltmarsh generally find themselves split among the two following factions.
+* **The Traditionalists.** The traditionalist faction is an alliance of the prominent fishing families and merchants in town, along with the workers who rely on those industries for a living. The traditionalists remember the terrible times during the Sea Princes’ raids and have no desire to see the City’s ambitions lead to open war.
+  
+* **The Loyalists.** The loyalists consist of newcomers who arrived from the westerrn reaches of Kaer Darul, loyal to King Kimbertos Skotti. They feel that the town should focus on becoming a useful asset to the crown and value the good of the Kaer before the good of the town.
+
+
+# Kaer Darul
+<br>Following the [[H - The Great Flood|The Great Flood]], the Dwarven cities on the west formed a coalition to help them defend themselves against the dangers of the underdark. The most prominent of them is Kaer Darul, which played a major role in the *Keepers'* success at ending **The Cataclysm**<br>
+![[kaer_darul_Player.png]]

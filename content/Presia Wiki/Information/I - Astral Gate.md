@@ -1,17 +1,11 @@
----
-draft: "true"
----
-### This page is part of the [[I - The Council of Overseers (WIP)|Overseers]] series, and is hidden from public view.
-
-# Description
-
-Astral gates are a device constructed by Srebruss during the Interplanar War against the [[I - The Council of Overseers (WIP)|Overseers]]. They allow for interplanar travel between the material plane and a pre-programmed outer plane. The Gates are large circular frames, engraved with runes that channel power directly from the [[I - The Divine Element (WIP)]], allowing for creatures and objects passing through to be transported to wherever the operator designates.
-
-# Known Locations
-
-## Severed Eye
-An Astral gate exists beneath Allahil under the control of Euris's Severed Eye, and is currently being employed by Ramiel to achieve her goal
-
-## Broken Gate
-
-Beneath the Chatire region, a replica astral gate that was constructed by the Drow of Vlyn'darastyl. Instead of access to the **Divine Element**, the replica gate was powered through the Elven god **Andlat**.
+Astral Gates are large circular magical devices that connect the Material plane to the outer and elemental planes and are able to pierce through [[Ph - The Veil|The Veil]]. Each gate is etched with runes that determine which plane the gate is connected to, allowing for travel to any known location within that plane. <br><br>Elven research has allowed for the reconstruction of the mechanisms behind how the Gates pierce the Veil, and have used it in tandem with ancient methods used to traverse the planes allowing for modern spells that permit Interplanar travel.<br><br>Very little is known about the civilization that constructed such enormous gates, and the technology and research the energy source needed to power them originally. Archaeologists agree that the Gates began to appear around 40,000 years ago and all the ones discovered were constructed within a single century of each other.
+## Known Locations
+Recorded Below are several known locations (As discovered by Players) where Astral gates have been found.
+### Severed Eye Gate
+Beneath the Colaris City of Allahil exists an Astral Gate controlled by a gang known as *[[F - The Severed Eye (WIP)|The Severed Eye]]* under direct supervision of their leader Euris Lunerys. The gate appears to be pointed to **Mount Celestia**
+### Broken Gate
+Beneath the Chatire region, a replica astral gate that was constructed by the Abysonnians of Vlyn'darastyl. It's unclear what methods were used to power the replica, but it was eventually disabled by [Placeholder for the Presia Party]
+### The Grand Gate
+This gate was discovered during the [[H - The Separation War|The Separation War]] beneath the ruins of *old Yllmel* and was moved to **The Grand Museum** in The City of Mists.
+### Glass Gate
+This gate was located beneath The Koa-toan *City of the Glass pool* in the Dwerian underdark. Agents of the Genie *Djelan* discovered its location and the city was assaulted by the genie's forces. The Sea Elf Laira Prof managed to get her hands on the gate first, and subsequently vanished alongside it. 

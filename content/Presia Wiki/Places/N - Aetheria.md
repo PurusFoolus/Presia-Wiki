@@ -1,5 +1,5 @@
 # Overview
-Aetheria is not a nation, rather it's a unique identity embraced by the Dwarves that live beneath the surface of Presia. Named so due to their cities having a Fake sky to simulate the day/night cycle of the surface. Aetheria consists of many city-states that lie close to the coast of the Unterzee that was formed by [[H - The Great Flood|The Great Flood]] and generally act as the first line of defense between the horrors of the underdark and the people of the surface.
+Aetheria is not a nation, rather it's a unique identity embraced by the Dwarves that live beneath the surface of Presia. Named so due to their cities having a Fake sky to simulate the day/night cycle of the surface. Aetheria consists of many city-states that lie close to the coast of the Vāhr that was formed by [[H - The Great Flood|The Great Flood]] and generally act as the first line of defense between the horrors of the underdark and the people of the surface.
 
 # History
 

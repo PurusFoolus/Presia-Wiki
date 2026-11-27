@@ -18,7 +18,7 @@ Most of my games take place in Dwerelith and Alalsasaria for the time being, so 
 
 # Races
 
-Unlike most generic fantasy settings, the most populous lineage on this continent is the [[L - Elves (Rewrite)|Elves of Alalsasaria]], followed by the Humans of Presia. The Geographical spread  is as follows in descending order of population:
+Unlike most generic fantasy settings, the most populous lineage on this continent is the [[L - Elves (WIP)|Elves of Alalsasaria]], followed by the Humans of Presia. The Geographical spread  is as follows in descending order of population:
 
 1- Dwerelith: Humans -> Elves -> Halflings -> Dragonborn -> Warforged.<br>
 2- Alalsasaria: Elves -> Gnomes -> Dwarves -> Celestial Elves.<br>
@@ -34,14 +34,14 @@ This section is dedicated to homebrew I officially endorse and also replacements
 
 Don't forget to follow the Character Creation rules in [[Table Rules]].
 
-**As is the nature with most Homebrew, their spell lists rarely ever get updated post-release, as such many of these will be missing spells that were released in official material later. If you wish to include one of those, make sure it is thematically appropriate for the class and if so feel free to include it, but please give me a heads-up.**<br>
+**As is the nature with most Homebrew, their spell lists rarely ever get updated post-release, as such many of these will be missing spells that were released in official material later (or even in 5.5e). If you wish to include one of those, make sure it is thematically appropriate for the class and if so feel free to include it, but please give me a heads-up.**<br>
 *Flavor Text/Lore goes in italics like this.*
 
 **[DM notes go in square brackets like these.]**
 
 ## Replacements
 
-**[The following options *replace* traditionally available options via first party material, and will be used in its stead]** <br><br>
+**[The following options *replace* traditionally available options via first party material, and will be used in their stead]** <br><br>
 [Presian Human (by yours truly)](https://homebrewery.naturalcrit.com/share/e6ivF4OBuqmh) - Replaces Standard Human. <br>
 *Humans are a deeply religious species, and their gods are ever-present in their lives. Be it Vis descending to bless a farmer's lands herself or Bellum standing on the front-lines of humanity's armies, they've made their presence well known, and their blessings upon humans are clear to all.* <br>
 **[I typically give a free feat at level one, and so Variant Human isn't allowed, and this one fits the lore of the Dwerian humans in my setting a bit more.]** <br><br>
@@ -61,14 +61,14 @@ Don't forget to follow the Character Creation rules in [[Table Rules]].
 *The Abyssonian drow have spent centuries adapting their eyes to the oppressive darkness of the Underdark leading their eyes to develop traits that helped them survive in the harsh environment.*<br>
 **[A little buff to the Abyssonianns to make them a viable choice compared to the surface Drow.]**<br><br>
 **Elves (High)** - Gains the following feature: [Consume a spell slot of first level or higher to sustain yourself in place of requiring food/water. You may also forego using your subrace cantrip for the day to gain the same effect]<br>
-*Foregoing a connection to nature, the High Elves maintained a fraction of the magical energy that formed the Precursor Elves that once roamed our world. This allowed them to harness the power of magic around them to sustain their physical form.*
+*Foregoing their connection to nature, the High Elves repurposed the magical energy that formed the Precursor Elves that once roamed our world. This allowed them to harness the power of magic around them to sustain their physical form.*
 
 ## Restricted Content
 
-[The Seeker (Credit to u/FriskyRisque)](https://www.gmbinder.com/share/-NM4yxEsw7dQbdWYpCRA) - Restriction: Drow Only. <br>
+[The Seeker (Credit to u/FriskyRisque)](https://www.gmbinder.com/share/-NM4yxEsw7dQbdWYpCRA) - Restriction: Surface Drow Only. <br>
 *Oracles are a special brand of Clerics that are given direct power and communications with the Drow goddess Kestal. The goddess handpicks every single one, and grants them divine visions of the future to help guide their path for the betterment of Drowkind. Not all Oracles are granted the same authority, though, and the goddess definitely has her favorites.*
 
-[The Inventor (Credit to u/KibblesTasty)](https://static1.squarespace.com/static/5e7eab9fcc76e2321541f8b3/t/62d708fb6a4bcc5aaf59af5d/1658259716353/Inventor2.2.3.pdf) - Restriction: Human Adjacent or Gnome<br>
+[The Inventor (Credit to u/KibblesTasty)](https://static1.squarespace.com/static/5e7eab9fcc76e2321541f8b3/t/62d708fb6a4bcc5aaf59af5d/1658259716353/Inventor2.2.3.pdf) - Restriction: Human Adjacent or Gnome Adjacent<br>
 *Artifice is an entirely human-made concept, the rationalization of the natural magics that penetrate this land into an organized science. With it, humans have been able to mix Advanced technology with magic to propel their civilization into greater heights than ever achieved before.* <br>
 **[This doesn't *replace* The artificer class, but it's a "side-grade." Feel free to use this instead of Artificer (but you can't multiclass between them). Heads up that this class is *huge* so it might take a minute to navigate it]**
 
@@ -101,4 +101,4 @@ This is content written by my friend [Mal (@BleedingSpring)](https://x.com/Bleed
 **Sanctified Undead**<br>
 *Unlike the Awakened undead powered by the unknown power of the Eruption, Sanctified undead are created via an ancient ritual made to purify undead and purge them of the foul necromancy that originally powered them. They're usually created for a purpose or to otherwise serve powerful clerics.*<br><br>
 **Planebound Yugoloth**<br>
-*Although [[Ph - The Veil (WIP)|The Veil]] acts to keep most extraplanar beings outside, many Yugoloths have gotten trapped as the Veil fell into place. Those Yugoloths have lost their connection to their home in Geheenna and are permanently stuck on the Material plane.*
+*Although [[Ph - The Veil|The Veil]] acts to keep most extraplanar beings outside, many Yugoloths have gotten trapped as the Veil fell into place. Those Yugoloths have lost their connection to their home in Geheenna and are permanently stuck on the Material plane.*
