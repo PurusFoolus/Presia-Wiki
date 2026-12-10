@@ -1,35 +1,3 @@
----
-title: Welcome to Presia!
----
-Hello traveler, welcome to the world's most vibrant continent. You've arrived at the perfect time for adventure and intrigue! Please, let me introduce you to the wonders of this ancient land.
-
-![[World Map.png]]
-
-Presia is one of three known continents that are spread across this globe and is roughly the size of real world Europe; It's also the Elvish homeland (among other races). Due to recent events, the outside world has crept into Presia and have made parts of it their home.
-
-(For a quick way to navigate this wiki, please check out the [[Glossary]] page)
-
-# Location
-
-The Presian continent is Vast and formed out of 6 major nations, [[N - Quick Overview|you can find a brief overview of them here.]]<br>
-These nations are The [[N - Dwerelith (Rewrite)|Colony of Dwerelith]], [[N - Alalsasaria (WIP)|Alalsasarian Empire]], [[N - Givilith (WIP)|The Kingdom of Givilith]], [[N - Horde Occupied Terrasol (WIP)|The Hordish Occupied Territories]], [[N - The Free North (WIP)|The Federation of the Free North]], and [[N - Whitneseria (rewrite)|Whitneseria]].
-<br>
-Most of my games take place in Dwerelith and Alalsasaria for the time being, so these two locations are the ones that are more important to read IMO and will get their pages first.
-
-# Races
-
-Unlike most generic fantasy settings, the most populous lineage on this continent is the [[L - Elves (WIP)|Elves of Alalsasaria]], followed by the Humans of Presia. The Geographical spread  is as follows in descending order of population:
-
-1- Dwerelith: Humans -> Elves -> Halflings -> Dragonborn -> Warforged.<br>
-2- Alalsasaria: Elves -> Gnomes -> Dwarves -> Celestial Elves.<br>
-3- Givilith: Drow -> Gnomes -> Dwarves.<br>
-4- The Horde: Goblins -> Hobgoblins -> Orcs -> Bugbears.<br>
-5- Whitneseria: Humans -> Yuan-ti.<br>
-6- The Free North: Elves = Humans -> a mixture of the remaining races.
-
----
-# Player Options
-
 This section is dedicated to homebrew I officially endorse and also replacements/restrictions placed on official WOTC options.
 
 Don't forget to follow the Character Creation rules in [[Table Rules]].
@@ -84,8 +52,7 @@ Don't forget to follow the Character Creation rules in [[Table Rules]].
 *Gunpowder was essential for the Dwerian conquest of Noarun. The elven sword and spell were no match for the explosive firepower of guns and cannons. Castle walls fell, and Covens burned as humanity advanced through their lands. Guns played a crucial role in stopping the Hordish advance.* <br>
 **[This provides additional options and features to flesh out the bare-bones rules provided in the base game]**<br><br>
 [Awakened Undead](https://walrock-homebrew.blogspot.com/2018/12/race-awakened-undead-fifth-draft.html) - No Restrictions<br>
-*After the Eruption of Mount Fjall in 5260, undead all across Presia burst through the ground and wandered the earth once more. Panic spread through the cities as they were swarmed by armies of Zombies and Skeletons. Throughout the mess, though, a new group of undead arose. Those who returned to life but retained their memories from the days they were alive alongside their sentience. They roam the land with purpose and a mysterious light behind their eyes.*
-
+*After the Eruption of Mount Fjall in 5282AS, undead all across Presia burst through the ground and wandered the earth once more. Panic spread through the cities as they were swarmed by armies of Zombies and Skeletons. Throughout the mess, though, a new group of undead arose. Those who returned to life but retained their memories from the days they were alive alongside their sentience. They roam the land with purpose and a mysterious light behind their eyes.*<br>[Someone wanted to play a Skeleton so I had a funny idea]
 ## Buried Mundane
 
 This is content written by my friend [Mal (@BleedingSpring)](https://x.com/BleedingSpring) that I've given some input on/helped with and I'm generally a fan of. This section will contain direct links to her releases and integration into the world of Presia

@@ -1,0 +1,23 @@
+Long ago, there was nothing. The world was but a void that encompassed all that existed, exists, and would exist. Then, one day, something crawled from the depths of the Void. A being, incomprehensibly vast, which took its first breath. Seele, the *soul* of the living world, pushed back against the oppressive nothingness that surrounded her and brought life from the great void.<br><br>Seele then created the mortal world, the very earth that we walk upon, and the sky that towers over us. The air we breath, and the water we drink. Then, she created animals to populate her world and finally she struck the stone and mud, imbuing them with breath and life.<br><br>The dwarves were not Seele's first creation. First, she created the dragons. Majestic beings with infinite potential. Secondly, she created the Elves. Tall, and slender, and full of her magic. Then, she created the gnomes. Closer to her image, and with the brilliant minds. Finally, she created the Dwarves in her own image. The perfect beings, made of her flesh and infused with her being.<br><br>The first of the dwarves were blessed by Seele herself, and through this blessing they established the first Dwarven civilization. It spanned the entirety of the known world, and the Dwarves lived in harmony with their neighbors. Seele handpicked those that she believed would best serve as her agents in the world of mortals, and they were ascended to become *The Saints*.
+
+# Worship
+In the eons since the ascension of the first saints, countless Dwarves were picked by Seele to represent her divine will. There have been thousands upon thousands of Saints that walked the earth, but most records of their existence have been lost throughout history, and many were intentionally destroyed by a vengeful Elvenkind during [[H - The Retreat|The Retreat]]. <br><br>Throughout the ages, many Saints rose to power and changed the landscape of Dwarven Civilization and then fell to obscurity. Historically, Sainthood has been quite the political matter and which Saints are deemed deserving of it will vary from Kaer to Kaer. Unless noted otherwise, the Saints presented below are generally accepted by a majority of Dwarves.
+
+## The Ancients
+### Saint Elzmad [Death] ♀
+### Saint []
+### Saint []
+## The Founders
+### Saint Helsa ♀
+Following the retreat, the surface dwarves struggled to process the materials down in the heart of the underdark. With pressures from the surface and the monsters that prowl the endless night, civilization faced collapse. Saint Helsa travelled deep into the darkness and to the birthplace of dwarvenkind at Kaer Ar Dtús. In the holy land, the Saintess spoke with Seele herself and uncovered the secret that led to the forging of the first dwarves. Using it, she constructed the first ever Ardus Forge. With this technology, she elevated Dwarvenkind from an age of darkness and into an age of light, leading into the discoveries that allowed Saint Merral to construct the first *Eye of Seele*.
+### Saint Merral ♂
+A great issue faced the Dwarves who lived after the retreat. While the advances of Saintess Helsa allowed them to construct a home for themselves within the underdark, their new predicament cut them off from Seele's divine light of the sun. Saint Merral ventured off into the heart of the enemy and braved the hostile surface to speak with Seele upon the highest mount. There, she granted him the technology necessary to construct a gateway between the darkness below and her radiant sunlight.
+### Saint []
+## Contemporary
+### Saint Procan ♂
+[[H - The Great Flood|The Great Flood]] shattered dwarven civilization. Kaer ar dtús was once again lost to the Dwarves, and much of the kingdom sunk beneath the black waves. Civilization neared its end as all knew it. The underdark denizens pushed the Dwarves to the edge. From the heart of the darkness rose Procan, a surface born Dwarf who descended into the depths of the underdark with knowledge of sailing the great seas. Seele chose him to herald the coming of a new age upon Dwarvenkind, and his work pioneered the invention of the great Submarines that allow Dwarven society to function.
+### Saint[]
+### Saint[]
+## Local Saints
+### Kaer Darul: Saint Thedgruid ♂
+Fifty years ago, a demonic gate appeared in the Abyssonian city of Vlyn'darastyl. The demons terrorized many of the Kaers west of the Unterzee, and lead to the destruction of *Kaer Dholtrim*. The Kaers were brought to their knees, and one when all hope seemed lost... Saint Thedgruid broke through the fog. He led an elite group of **Deep Ones** into the heart of Vlyn'darastyl and crushed the demon gate. His heroic efforts led to stability in the realms, and helped secure freedom for the Deep Ones.

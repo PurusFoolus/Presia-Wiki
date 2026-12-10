@@ -2,22 +2,18 @@ This should have all of the pages that currently exist for the Presia sheet maze
 
 Please be patient while I import/rewrite existing pages that exist elsewhere.
 
-[[Homepage|Home Page]]
-[[index|Changelog]]<br>
+[[index|Home Page]]
+[[Changelog]]<br>[[Player Options]]<br>
 Handouts
-[[TBN's Handout]]<br>[[Ghosts of Saltmarsh]]
+[[TBN's Handout]]<br>[[Ghosts of Saltmarsh]]<br><br>F - Factions<br><br>[[F - The Severed Eye (WIP)]]<br><br>H - Historical Events<br><br>[[H - War of a Million Spears (Rewrite)]]<br>[[H - The Great Flood]]<br>[[H - The Separation War]]<br>[[H - The Retreat]]<br>[[H - The Eruption of Mount Fjarl]]
 
-H - Historical Events
+I - Information
 
-[[H - War of a Million Spears (Rewrite)]]<br>[[H - The Great Flood]]<br>[[H - The Separation War]]
-
-I - Information Dumps
-
-[[I - Astral Gate]] <br>[[I - Sentient Undead]]<br>[[I - Presian Skyline (WIP)]]
+[[I - Astral Gate]]<br>[[I - Presian Skyline (WIP)]]
 
 L - Lineages
 
-[[L - Dragonborn]] <br>[[L - Dwarves (WIP)]]<br>[[L - Warforged (WIP)]]<br>[[L - Elves (WIP)]]
+[[L - Dragonborn]] <br>[[L - Dwarves]]<br>[[L - Warforged (WIP)]]<br>[[L - Elves (WIP)]]
 
 N/P - Nations/Places
 
@@ -29,4 +25,4 @@ Ph - Phenomenon
 
 R - Religion
 
-[[R - The Human Pantheon]]<br>[[R - The Saints of Kaer Morgen]]
+[[R - Children of the Stars]]<br>[[R - The Divine Shards]]<br>[[R - The Saints of Kaer ar dtús]]

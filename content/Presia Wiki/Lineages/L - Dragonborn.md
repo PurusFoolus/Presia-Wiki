@@ -5,7 +5,7 @@ Being an artificial race, the Dragonborn possess unique qualities that different
 
 ## Reproduction for the Dragonborn
 
-When the dragonborn were created. They were created to be a sterile race to be produced on demand and those that outlived their usefulness would be released to eventually die. However, under unknown circumstances, the waters flowing from the *Ruhig* mountain were  injected with a magical solution that cured their sterility. <br>
+When the dragonborn were created. They were created to be a sterile race to be produced on demand and those that outlived their usefulness would be released to eventually die. However, under unknown circumstances, the waters flowing from the *Ruhig* mountain were injected with a magical solution that cured their sterility. <br>
 Theories on how this happened vary, but since then the dragonborn have gained the ability to reproduce through laying eggs. The mother lays 2-4 eggs per pregnancy and the eggs take 8 – 12 weeks of incubation before they hatch into a dragonborn hatchling, which is about as large as a human infant. Dragonborn females are only fertile once every 10 years, which makes the number of dragonborn quite low in relation to humans.
 
 ## Dragonborn Culture
@@ -15,7 +15,7 @@ Dragonborn usually prefer light clothing to reflect the environment they live in
 The dragonborn were created to help those in need and further the wishes of the first Emperor and as such most of them are lawful and tend to be good, opting to help those in need even to their own detriment. Being created to be war machines, most dragonborn would rather live a life of adventure and battle than stay behind to focus on more scholarly tasks and a majority of them end up working as mercenaries or adventurers. However not all of them are motivated in this fashion and some stay behind to help their community and care for their young, which unfortunately leads to most dragonborn never knowing their parents well or at all.
 
 ## Dragonborn Religion
-The Dragonborn worship the [[R - The Human Pantheon|human gods]], as mandated by the republic. Traditionally dragonborn are more prone to worshipping Mors, Bellum, and Vita as the gods represent the beliefs that most dragonborn hold dear to their hearts.
+The Dragonborn worship the [[R - Children of the Stars|human gods]], as mandated by the republic. Traditionally dragonborn are more prone to worshipping Mors, Bellum, and Vita as the gods represent the beliefs that most dragonborn hold dear to their hearts.
 
 # History of the Dragonborn
 Dragonborn have had a rich history from their creation to their current standing in the Presian and Dwerian continents.
@@ -37,7 +37,7 @@ In the centuries following the war, the dragonborn were often employed by the Dw
 ## The Civil War
 
 Tension between the regions of the empire started to rise at the end of the 18th century eventually broke out in the city of [Placeholder] and the Empire fell into civil war. <br>
-The war lasted from 1771 to 1782 and was disastrous for many regions of the empire, and causing the Great [Capital City] fire of 1781. Throughout the war, Dragonborn mercenaries were employed by both sides of the war. Nearing the end, Lord Edmund of the Imperial Army sided with the [disgruntled states name] and assisted in forcing a coup and deposing the last Kaiser, Tiana VI. <br>
+The war lasted from 1771PU to 1782PU and was disastrous for many regions of the empire, and causing the Great [Capital City] fire of 1781. Throughout the war, Dragonborn mercenaries were employed by both sides of the war. Nearing the end, Lord Edmund of the Imperial Army sided with the [disgruntled states name] and assisted in forcing a coup and deposing the last Kaiser, Tiana VI. <br>
 Following the end of the war, the nation was restructured into a constitutional Republic, and the Dwerian Parliament was established, and the Dwerian peace force was abolished. <br>
 Many years of Peace followed after the Dwerian Republic came into being, and huge advancements were made in the way of science which gave birth to Artifice, and the [[L - Warforged (WIP)| Warforged]] being created led to the Dragonborn losing many of their positions in the Dwerian military/police.
 
